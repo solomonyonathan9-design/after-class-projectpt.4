@@ -1,0 +1,23 @@
+#d1{
+border: 3px solid black;
+    margin: 20px;
+    width: 200px;
+    float: right;
+    padding: 20px;
+    background-color: rgb(127, 237, 237);
+}
+#d2{
+border: 3px solid black;
+margin: 20px;
+width:250px;
+float: right;
+padding: 20px;
+background-color: rgb(243, 243, 176);
+}
+#d3{
+border: 3px solid black;
+margin: 20px;
+float :right;
+padding: 20px;
+background-color: rgb(247, 206, 145);
+}
